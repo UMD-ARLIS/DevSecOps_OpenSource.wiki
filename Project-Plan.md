@@ -18,15 +18,14 @@ The output of this project will provide a different level of inference for IC/Do
 
 ### Assumptions:
 
-1.	The [AIID](https://incidentdatabase.ai/?lang=en) (POC/Advisor: Sean McGregor) hosts and makes available existing AIID data for development and model training purposes ([code](https://github.com/responsible-ai-collaborative/aiid)); 
-2.	VSFS Students will utilize a taxonomy developed by Georgetown/CSET created for the AIID as a starting point;  
-3.	MITRE (POC/Advisor: Eric Bloedorn) and its [ATLAS](https://atlas.mitre.org/) team will provide assistance to VSFS interns in developing an ontology for the interns.
-4.	ARLIS and its partners (POC/Advisor: Joshua Poore) will provide [open-source](https://github.com/UMD-ARLIS/tika-document-ingest/tree/main) capabilities for document parsing, extraction, indexing, and transforming document indices into graph structures (see [sys diagram](https://github.com/UMD-ARLIS/tika-document-ingest/blob/system-diagrams/Pipeline.drawio.v2.svg)). 
-5.	All VSFS interns have access to the relevant AI Ethics Framework to help with understanding core concepts related to AI Ethics. 
+1. 2022 ARLIS RISC interns will use existing prototype source code developed by IQTLabs found [here](https://github.com/IQTLabs/OSSNutritionLabelPrototypes). Additional documentation found at their [website](https://www.iqt.org/open-source-software-nutrition-labels-scaling-up-with-anaconda-python/)
+2. 2022 ARLIS RISC interns will work directly with IQTLabs developers to frame objectives and receive instrumental support
+3. 2022 ARLIS RISC will start prototyping using existing ARLIS open-code bases for larger system builds (Flagon, Superset)
+4. ...
 
 ## Tasks:
 
-In order to develop a knowledge graph from the AIID, the following tasks will need be performed:
+...
 
 | Task | Description | Accountable | Advisors |
 |---|---|---|---|
@@ -41,35 +40,3 @@ In order to develop a knowledge graph from the AIID, the following tasks will ne
 |---|---|---|---|---|
 | [NLP: Extract Org Names from Docs](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/wiki/NLP:-Extract-Org-Names-from-Docs) | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
 | Onto: Apply Subset of ATLAS onto to AIID | Impose subset of ATLAS ontology to AIID, query to see if we can't find the right organizations | AIID, NLTK, Atlas organization | Query demonstrating that we can discover the right AIID docus using AIID (not just CSET) | --- |
-
-
-
-
-### Assumptions:
-
-1.	The [AIID](https://incidentdatabase.ai/?lang=en) (POC/Advisor: Sean McGregor) hosts and makes available existing AIID data for development and model training purposes ([code](https://github.com/responsible-ai-collaborative/aiid)); 
-2.	VSFS Students will utilize a taxonomy developed by Georgetown/CSET created for the AIID as a starting point;  
-3.	MITRE (POC/Advisor: Eric Bloedorn) and its [ATLAS](https://atlas.mitre.org/) team will provide assistance to VSFS interns in developing an ontology for the interns.
-4.	ARLIS and its partners (POC/Advisor: Joshua Poore) will provide [open-source](https://github.com/UMD-ARLIS/tika-document-ingest/tree/main) capabilities for document parsing, extraction, indexing, and transforming document indices into graph structures (see [sys diagram](https://github.com/UMD-ARLIS/tika-document-ingest/blob/system-diagrams/Pipeline.drawio.v2.svg)). 
-5.	All VSFS interns have access to the relevant AI Ethics Framework to help with understanding core concepts related to AI Ethics. 
-
-## Tasks:
-
-In order to develop a knowledge graph from the AIID, the following tasks will need be performed:
-
-| Task | Description | Accountable | Advisors |
-|---|---|---|---|
-| Data Collection | identify requirements for and develop web scraping capabilities to augment the AIID corpus (with AIID) | [,] | [ORG] |
-| NLP | identify requirements for and develop NLP extraction libraries | [,] | [ORG] |
-| Ontology Development | identify requirements for existing CSET Ontology and ATLAS framework (with MITRE) | [,] | [ORG] |
-| AIID Alignment | Identify user access, exploration, and interaction requirements (with AIID) | [,] | [ORG] |
-
-## Milestones:
-
-| Task | Description | Entrance | Exit | Date |
-|---|---|---|---|---|
-| [NLP: Extract Org Names from Docs](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/wiki/NLP:-Extract-Org-Names-from-Docs) | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
-| Onto: Apply Subset of ATLAS onto to AIID | Impose subset of ATLAS ontology to AIID, query to see if we can't find the right organizations | AIID, NLTK, Atlas organization | Query demonstrating that we can discover the right AIID docus using AIID (not just CSET) | --- |
-
-
-
