@@ -27,16 +27,13 @@ The output of this project will provide a different level of inference for IC/Do
 
 ...
 
-| Task | Description | Accountable | Advisors |
+| Task | Description | Accountable | Manager |
 |---|---|---|---|
-| Data Collection | identify requirements for and develop web scraping capabilities to augment the AIID corpus (with AIID) | `mattyokan`, `James` | AIID |
-| NLP | identify requirements for and develop NLP extraction libraries | `SarahWelvaert`, `rachelngordon` | ARLIS |
-| Ontology Development | identify requirements for existing CSET Ontology and ATLAS framework (with MITRE) | `John`,`SarahWelvaert` | MITRE/ATLAS |
-| AIID Alignment | Identify user access, exploration, and interaction requirements (with AIID) | `James` | AIID |
+| name | descr. | `githubId`, | `  |
+
 
 ## Milestones:
 
 | Task | Description | Entrance | Exit | Date |
 |---|---|---|---|---|
-| [NLP: Extract Org Names from Docs](https://github.com/UMD-ARLIS/AIID_KnowledgeGraph/wiki/NLP:-Extract-Org-Names-from-Docs) | Extract affected organization names from Docs programmatically, compare against pre-labeled AIID corpus | AIID corpus, NLTK | Precision, Accuracy Metrics for extracted org names | --- |
-| Onto: Apply Subset of ATLAS onto to AIID | Impose subset of ATLAS ontology to AIID, query to see if we can't find the right organizations | AIID, NLTK, Atlas organization | Query demonstrating that we can discover the right AIID docus using AIID (not just CSET) | --- |
+|  |  |  |  | |
